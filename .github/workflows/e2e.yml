@@ -83,15 +83,18 @@ jobs:
           # Strapi's password rule: upper- and lower-case letter and a number.
           for v in DEMO_ADMIN_PASSWORD DEMO_EDITOR_PASSWORD; do
             value="Pw$(openssl rand -hex 12)9"
+            # nosemgrep: unsafe-add-mask-workflow-command -- a random value made for this run only, masked so it stays out of the log
             echo "::add-mask::$value"
             echo "$v=$value" >> "$GITHUB_ENV"
           done
           for v in ADMIN_JWT_SECRET API_TOKEN_SALT TRANSFER_TOKEN_SALT JWT_SECRET ENCRYPTION_KEY; do
             value="$(openssl rand -hex 16)"
+            # nosemgrep: unsafe-add-mask-workflow-command -- a random value made for this run only, masked so it stays out of the log
             echo "::add-mask::$value"
             echo "$v=$value" >> "$GITHUB_ENV"
           done
           keys="$(openssl rand -hex 16),$(openssl rand -hex 16)"
+          # nosemgrep: unsafe-add-mask-workflow-command -- a random value made for this run only, masked so it stays out of the log
           echo "::add-mask::$keys"
           echo "APP_KEYS=$keys" >> "$GITHUB_ENV"
           {

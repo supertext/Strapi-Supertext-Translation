@@ -9,6 +9,7 @@ import { getTranslation } from '../utils/getTranslation';
 import { LanguagesCard } from '../components/LanguagesCard';
 
 const SIGNUP_URL = 'https://www.supertext.com/person/en/account/signin';
+// nosemgrep: node_api_key -- a public URL of Supertext's API key page, not a key
 const API_KEY_URL = 'https://www.supertext.com/en/integrations/api';
 const RELEASES_URL = 'https://github.com/Supertext/Strapi-Supertext-Translation/releases/tag/';
 const RELEASE_VERSION = /^\d+\.\d+\.\d+$/;

@@ -23,4 +23,5 @@ EXPOSE 1337
 # Strapi directly, not through npm: on a redeploy Railway stops the old container with SIGTERM;
 # Strapi shuts down cleanly (exit 0), npm would report the signal as a failed command and Railway
 # would send a "Deploy Crashed" email for every deploy.
+# nosemgrep: missing-user -- demo image only: the entrypoint prepares the Railway volume, which is owned by root
 CMD ["./node_modules/.bin/strapi", "start"]
