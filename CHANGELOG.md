@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tested with Strapi 5.64.0 (the demo moved from 5.63.0 to 5.64.0).
+- Security: the development setup and the demo also force the fixed versions of `ws` (8.23.1) and `tar` 7 (7.5.24) that Strapi pins to vulnerable releases (npm `overrides`). No change to the plugin itself.
+
 ## 1.1.0 — 2026-11-26
 
 - Added: Indonesian, Romanian, Thai and Vietnamese (`id`, `ro`, `th`, `vi`) can be chosen as Supertext languages, all with formal and informal address (Supertext SDK 0.7.0).
