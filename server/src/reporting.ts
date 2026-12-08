@@ -1,6 +1,6 @@
 /**
  * Version reports to the Supertext Commando Center, the automatic API key check and the
- * callback ping (Commando-Center-Supertext-Translation → docs/DEVELOPER.md → Report protocol).
+ * callback ping (PluginHealth-Supertext-Translation → docs/DEVELOPER.md → Report protocol).
  * The protocol is Supertext Plugin Health's (`InstallationReporter`, `pingResponse`, bundled in
  * vendor/supertext-plugin-health); the key check is the Supertext SDK's (`checkApiKey()`). This file
  * only gives them what Strapi knows: the site URL, the Strapi and plugin versions, and a place to

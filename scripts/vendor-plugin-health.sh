@@ -2,7 +2,7 @@
 # Copies Supertext Plugin Health's TypeScript sources into server/src/vendor/supertext-plugin-health,
 # where the plugin's own TypeScript build compiles them into dist/ with the rest of the plugin, so
 # sites install nothing besides the plugin.
-# Source: https://github.com/Supertext/Commando-Center-Supertext-Translation (plugin-health/typescript/src).
+# Source: https://github.com/Supertext/PluginHealth-Supertext-Translation (plugin-health/typescript/src).
 #
 #   scripts/vendor-plugin-health.sh [commit-or-branch]                 (default: main)
 #   PLUGIN_HEALTH_DIR=/path/to/clone scripts/vendor-plugin-health.sh   (use a local clone as it is)
@@ -14,7 +14,7 @@ trap 'rm -rf "$work"' EXIT
 if [ -n "${PLUGIN_HEALTH_DIR:-}" ]; then
   src="$(cd "$PLUGIN_HEALTH_DIR" && pwd)"
 else
-  git clone -q https://github.com/Supertext/Commando-Center-Supertext-Translation "$work/center"
+  git clone -q https://github.com/Supertext/PluginHealth-Supertext-Translation "$work/center"
   git -C "$work/center" checkout -q "$ref"
   src="$work/center"
 fi
@@ -47,11 +47,11 @@ printf '%s\n' "$version" > "$dest/VERSION"
 cat > "$dest/README.md" <<EOT
 # Supertext Plugin Health (bundled copy)
 
-TypeScript part of [Supertext Plugin Health](https://github.com/Supertext/Commando-Center-Supertext-Translation/tree/main/plugin-health)
+TypeScript part of [Supertext Plugin Health](https://github.com/Supertext/PluginHealth-Supertext-Translation/tree/main/plugin-health)
 (version reports, API key check result and reachability ping for the Supertext Commando Center),
 version $version, commit \`$commit\`, compiled with the plugin.
 
-Don't edit these files: fix it in Commando-Center-Supertext-Translation/plugin-health, then run
+Don't edit these files: fix it in PluginHealth-Supertext-Translation/plugin-health, then run
 \`scripts/vendor-plugin-health.sh\`.
 EOT
 echo "server/src/vendor/supertext-plugin-health: Supertext Plugin Health (TypeScript) $version from commit $commit"
