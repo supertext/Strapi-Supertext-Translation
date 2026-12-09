@@ -1,5 +1,7 @@
 # Supertext Translation for Strapi
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17913/badge)](https://www.bestpractices.dev/projects/17913)
+
 Translate Strapi 5 entries into other locales with **Supertext AI**, straight from the Content Manager.
 
 Open an entry, tick the languages in the **Supertext translation** panel, click **Translate with Supertext** — the plugin translates every localized text field (including rich text, components and dynamic zones) in one request per language and saves the result as a draft for review.
@@ -120,6 +122,8 @@ Supertext offers AI and professional translation plugins for these systems:
 ## Support
 
 Questions, problems or ideas? Use the [Supertext support form](https://integrations.supertext.com/en/support?platform=strapi): describe what happened and you get an answer by email, in your language. Requests are tracked as issues in this repository, without your name and email address. Developers are welcome to open issues and pull requests here directly. Security issues: see [SECURITY.md](SECURITY.md).
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
