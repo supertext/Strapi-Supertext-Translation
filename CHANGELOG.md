@@ -2,9 +2,9 @@
 
 ## Unreleased
 
-- Tested with Strapi 5.65.0 (the demo moved from 5.63.0 to 5.65.0).
+- Tested with Strapi 5.66.0 (the demo moved from 5.63.0 to 5.66.0; development setup on `@strapi/design-system` and `@strapi/icons` 2.5.0, as Strapi 5.66 uses).
 - Security: the development setup and the demo also force the fixed versions of `ws` (8.23.1), `tar` 7 (7.5.24), `dompurify` (3.5.1) and `minimatch` 11 (11.0.12) that Strapi pins to vulnerable releases (npm `overrides`). No change to the plugin itself.
-- Updated `node-html-parser` to 9.0.17 (was 9.0.7).
+- Updated `node-html-parser` to 9.0.22 (was 9.0.7).
 
 ## 1.1.0 — 2026-11-26
 

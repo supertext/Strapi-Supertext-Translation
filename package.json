@@ -60,18 +60,18 @@
     "docs:movie:install": "node test/docs-movie-install.mjs"
   },
   "dependencies": {
-    "node-html-parser": "^9.0.17"
+    "node-html-parser": "^9.0.22"
   },
   "devDependencies": {
-    "@strapi/design-system": "^2.3.1",
-    "@strapi/icons": "^2.3.1",
+    "@strapi/design-system": "^2.5.0",
+    "@strapi/icons": "^2.5.0",
     "@strapi/sdk-plugin": "^6.1.1",
-    "@strapi/strapi": "^5.65.0",
-    "@strapi/typescript-utils": "^5.65.0",
+    "@strapi/strapi": "^5.66.0",
+    "@strapi/typescript-utils": "^5.66.0",
     "@types/react": "^18.3.32",
     "@types/react-dom": "^18.3.7",
-    "playwright": "^1.65.2",
-    "prettier": "^3.10.2",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-intl": "^6.8.9",
