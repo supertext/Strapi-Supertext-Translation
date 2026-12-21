@@ -27,10 +27,10 @@ import {
 import { SDK_VERSION } from './vendor/supertext-sdk/index';
 import { apiKeyFingerprint, SupertextClient, type SupertextClientOptions } from './vendor/supertext-sdk/v1/index';
 import { LIVE_ENDPOINT, USER_AGENT } from './supertext/client';
-import { PLUGIN_NAME, pluginVersion } from './version';
+import { PLUGIN_NAME, PLUGIN_SLUG, pluginVersion } from './version';
 
 /** The GitHub repository name: the center reads the latest release from it. */
-export { PLUGIN_NAME };
+export { PLUGIN_NAME, PLUGIN_SLUG };
 /** The ping route below Strapi's REST prefix (content API route `GET /ping` of the plugin `supertext`). */
 export const PING_PATH = '/supertext/ping';
 
@@ -115,7 +115,7 @@ export class Reporting {
 
   /** The ping route's answer (status, headers and body exactly as Plugin Health gives them). */
   ping(challenge: unknown): PingResponse {
-    return pingResponse(typeof challenge === 'string' ? challenge : null, { plugin: PLUGIN_NAME, enabled: this.enabled });
+    return pingResponse(typeof challenge === 'string' ? challenge : null, { plugin: PLUGIN_SLUG, enabled: this.enabled });
   }
 
   reporter(url: string, languages?: LanguageMapping[]): InstallationReporter {
@@ -124,7 +124,7 @@ export class Reporting {
     return new InstallationReporter({
       enabled: versionReportsEnabled(settings),
       siteUrl: url,
-      plugin: { name: PLUGIN_NAME, version: pluginVersion() ?? '0.0.0' },
+      plugin: { name: PLUGIN_SLUG, version: pluginVersion() ?? '0.0.0' },
       system: { name: 'Strapi', version: this.ctx.strapiVersion() },
       sdkVersion: SDK_VERSION,
       callbackUrl: `${url}${prefix}${PING_PATH}`,

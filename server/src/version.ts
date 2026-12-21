@@ -6,6 +6,8 @@ export const PACKAGE_NAME = 'strapi-plugin-supertext-translation';
 
 /** The plugin's name in version reports, translation files and the User-Agent (the GitHub repository's name). */
 export const PLUGIN_NAME = 'Strapi-Supertext-Translation';
+/** The plugin's slug for Supertext Plugin Health: its GitHub repository name in lower case (integrations-demo-assets → DEMOS.md). */
+export const PLUGIN_SLUG = 'strapi-supertext-translation';
 
 let cached: string | null | undefined;
 

@@ -71,7 +71,7 @@ describe('Reporting', () => {
       schema: 1,
       event: 'installed',
       site_url: 'https://cms.example.ch',
-      plugin: { name: 'Strapi-Supertext-Translation', version: pluginVersion() },
+      plugin: { name: 'strapi-supertext-translation', version: pluginVersion() },
       system: { name: 'Strapi', version: '5.57.0' },
       runtime: { name: 'Node.js' },
       sdk_version: SDK_VERSION,
@@ -143,7 +143,7 @@ describe('Reporting', () => {
     const ok = r.ping('abcdefghijklmnop1234');
     expect(ok.status).toBe(200);
     expect(ok.headers).toMatchObject({ 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
-    expect(JSON.parse(ok.body)).toEqual({ ok: true, plugin: 'Strapi-Supertext-Translation', challenge: 'abcdefghijklmnop1234' });
+    expect(JSON.parse(ok.body)).toEqual({ ok: true, plugin: 'strapi-supertext-translation', challenge: 'abcdefghijklmnop1234' });
     expect(r.ping('short').status).toBe(400);
     expect(r.ping(['abcdefghijklmnop1234']).status).toBe(400);
     expect(r.ping('<script>alert(1)</script>xx').body).toBe('{"ok":false}');
