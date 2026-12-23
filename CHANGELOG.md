@@ -3,8 +3,8 @@
 ## Unreleased
 
 - Version reports and the ping answer name the plugin by its slug, `strapi-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Strapi-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
-- Tested with Strapi 5.66.0 (the demo moved from 5.63.0 to 5.66.0; development setup on `@strapi/design-system` and `@strapi/icons` 2.5.0, as Strapi 5.66 uses).
-- Security: the development setup and the demo also force the fixed versions of `ws` (8.23.1), `tar` 7 (7.5.24), `dompurify` (3.5.1) and `minimatch` 11 (11.0.12) that Strapi pins to vulnerable releases (npm `overrides`). No change to the plugin itself.
+- Tested with Strapi 5.67.0 (the demo moved from 5.63.0 to 5.67.0; development setup on `@strapi/design-system` and `@strapi/icons` 2.6.0, as Strapi 5.67 uses).
+- Security: the development setup and the demo also force the fixed versions of `ws` (8.23.1), `tar` 7 (7.5.24), `dompurify` (3.5.1), `minimatch` 11 (11.0.12), `axios` (1.23.0), `semver` 7 (7.8.6) and `postcss-selector-parser` 7 (7.2.1) that Strapi pins to vulnerable releases (npm `overrides`). No change to the plugin itself.
 - Updated `node-html-parser` to 9.0.22 (was 9.0.7).
 
 ## 1.1.0 — 2026-11-26
